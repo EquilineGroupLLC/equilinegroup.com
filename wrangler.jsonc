@@ -13,6 +13,6 @@
   "routes": [
     { "pattern": "equilinegroup.com", "custom_domain": true },
     { "pattern": "www.equilinegroup.com", "custom_domain": true }
-  ]
-  "preview": {}
+  ],
+  "previews": {}
 }
