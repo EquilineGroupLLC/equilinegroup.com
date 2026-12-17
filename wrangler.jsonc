@@ -1,8 +1,7 @@
 {
-  "$schema": "./node_modules/wrangler/config-schema.json",
   "name": "equilinegroup-portal",
   "main": "./worker/index.js",
-  "compatibility_date": "2026-12-16",
+  "compatibility_date": "2026-12-17",
   "workers_dev": false,
   "assets": {
     "directory": "./dist",
@@ -15,3 +14,4 @@
     { "pattern": "www.equilinegroup.com", "custom_domain": true }
   ]
 }
+
