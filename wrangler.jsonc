@@ -1,6 +1,6 @@
 {
   "$schema": "./node_modules/wrangler/config-schema.json",
-  "name": "equilinegroup-portal",
+  "name": "equilinegroup-com",
   "main": "./worker/index.js",
   "compatibility_date": "2026-12-16",
   "workers_dev": false,
